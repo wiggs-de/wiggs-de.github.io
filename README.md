@@ -1,8 +1,8 @@
 -------------------------------------------------------------------------------
 THE STATIC SITE PROJECT
-This version of the site (v.003) was introduced:
-in the spring of 2024 by Dev Wiggers.
-howdy@wiggs.de aren.a: https://www.are.na/dev-plant
+This version of the site (v.004) was introduced:
+in the spring of 2026 by Dev Wiggers.
+howdy@wiggs.de 
 
 --------------------------------------------------------------------------------
 ON DIGITAL SPACES
@@ -55,10 +55,9 @@ https://pages.github.com
 
 You can set up a redirect for a custom domain!
 
-There are many different code editors to choose from. I use ATOM (even tho it
-has been sunset).
+There are many different code editors to choose from. I use COTEDITOR (windows/linux users will need to find an alternative).
 
-https://atom-editor.cc
+https://coteditor.com
 
 VSCode is aslo popular.
 
